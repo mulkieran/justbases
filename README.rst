@@ -24,6 +24,13 @@ make use of. No differentiation is made among different Python operations.
 With respect to division in an arbitrary base, the complexity is bounded
 by the value of the divisor, unless a precision limit is set.
 
+Benchmarks
+----------
+Run ``make benchmark`` from the source checkout to time division and its
+inverse for terminating, repeating and precision-limited decimals.
+Each result is the best time per call over five runs. Compare revisions
+on the same machine with the same Python interpreter.
+
 Related Packages
 ----------------
 

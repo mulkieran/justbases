@@ -7,6 +7,10 @@ lint:
 test:
 	python3 -m unittest discover --verbose tests
 
+.PHONY: benchmark
+benchmark:
+	PYTHONPATH=src python3 benchmarks/division.py
+
 .PHONY: coverage
 coverage:
 	python3 -m coverage --version
