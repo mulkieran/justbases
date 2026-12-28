@@ -7,6 +7,11 @@ Conversion of a rational number to a representation in any base. Any
 rational number can be represented as a repeating sequence in any base.
 Any integer is representable as a terminating sequence in any base.
 
+Documentation
+-------------
+See the `documentation sources <https://github.com/mulkieran/justbases/tree/master/doc>`_
+and the `usage guide <https://github.com/mulkieran/justbases/blob/master/doc/usage.rst>`_.
+
 Motivation
 ----------
 This facility does not seem to exist in standard Python numerical packages
